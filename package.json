@@ -1,0 +1,30 @@
+{
+  "name": "meeting-notes-summarizer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google-ai/generativelanguage": "^3.3.0",
+    "@google-cloud/vertexai": "^1.10.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "google-auth-library": "^10.2.1",
+    "googleapis": "^156.0.0",
+    "groq-sdk": "^0.6.0",
+    "mammoth": "^1.10.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
+    "openai": "^5.12.2",
+    "resend": "^4.8.0"
+  },
+  "main": "script.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
